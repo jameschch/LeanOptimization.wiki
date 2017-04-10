@@ -2,7 +2,7 @@
 
 https://github.com/jameschch/LeanOptimization
 
-If you wish to enable parallel logging, you will need to modify your lean build as per this commit:
+If you wish to enable parallel logging, you will need to modify your lean build as per this commit (otherwise, you will need to disable logging):
 
 https://github.com/jameschch/Lean/commit/0115dabd16b0d6e88794b20f7415d76702349c6
 

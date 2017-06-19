@@ -2,9 +2,7 @@
 
 https://github.com/jameschch/LeanOptimization
 
-If you wish to enable parallel logging, you will need to modify your lean build as per this commit (otherwise, you will need to disable logging):
-
-https://github.com/jameschch/Lean/commit/0115dabd16b0d6e88794b20f7415d76702349c6
+It is no longer necessary to modify your lean build. You need simply to configure the optimizer and target configuration settings in your algorithms.
 
 If you're familiar with running algorithms in Lean, the optimizer should be fairly familiar. I would suggest you run the example algorithm first and then change the configuration to suit your needs:
 
@@ -13,3 +11,5 @@ https://github.com/jameschch/LeanOptimization/blob/master/Optimization/optimizat
 The supported config settings are documented here:
 
 https://github.com/jameschch/LeanOptimization/blob/master/Optimization/OptimizerConfiguration.cs
+
+Whereas the main Optimization tool will execute an optimization sequence of generations for a single time period, the Optimization.Batcher allow optimization against multiple sequential time periods.

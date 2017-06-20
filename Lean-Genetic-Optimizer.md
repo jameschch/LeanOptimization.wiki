@@ -12,4 +12,4 @@ The supported config settings are documented here:
 
 https://github.com/jameschch/LeanOptimization/blob/master/Optimization/OptimizerConfiguration.cs
 
-Whereas the main Optimization tool will execute an optimization sequence of generations for a single time period, the Optimization.Batcher allow optimization against multiple sequential time periods.
+Whereas the main Optimization tool will execute an optimization sequence of generations for a single time period, the Optimization.Batcher allows optimization against multiple sequential time periods.
